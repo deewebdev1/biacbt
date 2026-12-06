@@ -1,5 +1,11 @@
 {
   "functions": {
     "api/admin.js": { "maxDuration": 60 }
-  }
+  },
+  "rewrites": [
+    { "source": "/login.html", "destination": "/app.html" },
+    { "source": "/home.html", "destination": "/app.html" },
+    { "source": "/quiz.html", "destination": "/app.html" },
+    { "source": "/results.html", "destination": "/app.html" }
+  ]
 }
